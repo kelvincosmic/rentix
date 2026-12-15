@@ -1,0 +1,6 @@
+{
+  "name": "Rentix",
+  "description": "Calculadora y asesor IA de Ingeniería Económica, evaluación de proyectos y análisis de rentabilidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Rentix</string>
+    <string name="app_tagline">Ingeniería Económica y Evaluación IA</string>
+    <string name="cd_open_drawer">Abrir menú de módulos</string>
+    <string name="cd_help_formula">Ver fórmulas y procedimiento paso a paso</string>
+    <string name="cd_share_report">Compartir reporte financiero</string>
+    <string name="cd_camera_capture">Tomar fotografía del problema</string>
+    <string name="cd_gallery_pick">Seleccionar imagen de galería</string>
+    <string name="cd_clear_image">Quitar imagen adjunta</string>
+    <string name="cd_rentix_logo">Logo de Rentix</string>
+</resources>
